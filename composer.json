@@ -1,0 +1,10 @@
+{
+    "name": "clauxel/aiprediction-forecast-score",
+    "description": "Score resolved binary forecasts with Brier score, log loss and calibration bins in one pass.",
+    "type": "library",
+    "license": "MIT",
+    "homepage": "https://aiprediction.io/",
+    "keywords": ["forecasting", "calibration", "brier-score", "probability"],
+    "require": {"php": "^8.1"},
+    "autoload": {"psr-4": {"AiPrediction\\ForecastScore\\": "src/"}}
+}
